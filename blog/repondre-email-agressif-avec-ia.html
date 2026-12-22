@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Répondre à un email agressif avec l'IA sans aggraver les choses</title>
+  <meta name="description" content="Un email agressif vient d'arriver ? Ce qu'il faut dire à l'IA avant de lui demander une réponse, un prompt à copier et les erreurs à relire de près." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mathieugiroux.fr/blog/repondre-email-agressif-avec-ia.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Répondre à un email agressif avec l'IA sans aggraver les choses",
+  "description": "Un email agressif vient d'arriver ? Ce qu'il faut dire à l'IA avant de lui demander une réponse, un prompt à copier et les erreurs à relire de près.",
+  "author": {
+    "@type": "Person",
+    "name": "Mathieu Giroux"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "IA pour Tous"
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Puis-je coller l'email reçu dans ChatGPT ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mieux vaut éviter. Un email contient presque toujours un nom, parfois une adresse ou un numéro de client. Racontez les faits avec vos mots, ça suffit largement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Et si la réponse sonne faux ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Changez-la à la main. Vous pouvez aussi demander à l'IA de garder le même contenu avec des phrases plus simples, puis comparer. Si vous ne diriez jamais la phrase à voix haute, elle n'a rien à faire dans votre email."
+      }
+    }
+  ]
+}
+</script>
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --cream: #faf9f7;
+      --black: #111110;
+      --grey: #6b6b6b;
+      --light-grey: #e8e6e2;
+    }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { background: var(--cream); color: var(--black); font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; line-height: 1.7; }
+
+    /* NAV */
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; border-bottom: 1px solid var(--light-grey); position: sticky; top: 0; background: var(--cream); z-index: 100; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; text-decoration: none; color: var(--black); }
+    .nav-cta { background: var(--black); color: white; padding: 0.5rem 1.2rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 500; text-decoration: none; }
+    .nav-cta:hover { opacity: 0.85; }
+
+    /* ARTICLE */
+    .article-container { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+
+    .breadcrumb { font-size: 0.8rem; color: var(--grey); margin-bottom: 2rem; }
+    .breadcrumb a { color: var(--grey); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--black); }
+
+    .article-meta { font-size: 0.8rem; color: var(--grey); margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+    h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
+
+    .article-intro { font-size: 1.1rem; color: var(--grey); line-height: 1.8; margin-bottom: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid var(--light-grey); }
+
+    h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; margin: 2.5rem 0 1rem; }
+    h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 0.6rem; }
+    p { margin-bottom: 1.2rem; }
+    ul, ol { padding-left: 1.5rem; margin-bottom: 1.2rem; }
+    li { margin-bottom: 0.6rem; }
+
+    .encadre { background: white; border: 1px solid var(--light-grey); border-radius: 8px; padding: 1.5rem; margin: 2rem 0; }
+    .encadre-titre { font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.8rem; color: var(--grey); }
+
+    .snippet { background: white; border: 1px solid var(--light-grey); border-left: 3px solid var(--black); border-radius: 8px; padding: 1.5rem; margin: 1.5rem 0; font-size: 0.95rem; }
+    .snippet-titre { font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.8rem; color: var(--grey); }
+    .snippet p { margin-bottom: 0.6rem; font-style: italic; }
+
+    .faq { margin-top: 2.5rem; }
+    .faq-item { border-top: 1px solid var(--light-grey); padding: 1.2rem 0; }
+    .faq-q { font-weight: 600; margin-bottom: 0.5rem; }
+    .faq-a { color: var(--grey); font-size: 0.95rem; }
+
+    .cta-block { background: var(--black); color: white; border-radius: 12px; padding: 2.5rem; margin: 3rem 0; text-align: center; }
+    .cta-block h3 { color: white; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.8rem; }
+    .cta-block p { color: rgba(255,255,255,0.7); margin-bottom: 1.5rem; font-size: 0.95rem; }
+    .btn-white { background: white; color: var(--black); padding: 0.8rem 2rem; border-radius: 2rem; font-weight: 600; text-decoration: none; font-size: 0.95rem; display: inline-block; }
+    .btn-white:hover { opacity: 0.9; }
+
+    a { color: var(--black); }
+    a:hover { opacity: 0.65; }
+    .related-articles { border-top: 1px solid var(--light-grey); margin-top: 3rem; padding-top: 2rem; }
+    .related-articles h3 { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--grey); margin-bottom: 1rem; }
+    .related-link { display: block; padding: 1rem 0; border-bottom: 1px solid var(--light-grey); text-decoration: none; color: var(--black); font-weight: 500; }
+    .related-link:hover { opacity: 0.65; }
+    footer { border-top: 1px solid var(--light-grey); padding: 2rem; text-align: center; font-size: 0.8rem; color: var(--grey); }
+    footer a { color: var(--grey); }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">IA pour Tous .</a>
+  <a class="nav-cta" href="/#guide">Guide gratuit</a>
+</nav>
+<article class="article-container">
+  <div class="breadcrumb"><a href="/">Accueil</a> › <a href="/blog/">Blog</a> › Répondre à un email agressif</div>
+  <p class="article-meta">Mathieu Giroux · 22 décembre 2026 · 4 min de lecture</p>
+  <h1>Répondre à un email agressif avec l'IA sans aggraver les choses</h1>
+  <p class="article-intro">Avant de demander une réponse à l'IA, donnez-lui votre version des faits. Ce qui est vrai dans le reproche, ce qui ne l'est pas, et ce que vous acceptez de proposer. Sans ça, elle invente ou elle s'excuse pour tout.</p>
+  <h2>Le mauvais réflexe</h2>
+  <p>On reçoit un message sec, on le colle dans ChatGPT, on tape "réponds". Ça marche, au sens où un texte sort. Mais l'IA ne sait pas si le client a raison. Elle ne sait pas non plus que vous l'avez prévenu mardi. Alors elle présente des excuses générales et promet que tout sera réglé rapidement.</p>
+  <p>Cette promesse, c'est vous qui la signez.</p>
+  <h2>D'abord, posez les faits sur le papier</h2>
+  <p>Attendez dix minutes si vous le pouvez. Notez ensuite ce qui s'est passé, sans commentaire. "Livraison prévue le 3, reçue le 8" servira à l'IA. "Client de mauvaise foi" ne lui servira à rien, même si ça soulage de l'écrire.</p>
+  <p>Regardez alors le reproche en face. Il y a souvent une part de vrai, et la reconnaître vite calme mieux qu'un long paragraphe de justification. Décidez aussi ce que vous pouvez offrir pour de bon : un remboursement, un appel, un délai ferme. C'est votre décision, pas celle de la machine.</p>
+  <p>Retirez enfin les noms et les numéros de dossier. "Le client" et "la commande" suffisent. Si vous écrivez pour votre travail, vérifiez ce que votre entreprise autorise avec ces outils.</p>
+  <h2>Le prompt à copier</h2>
+  <div class="snippet">
+    <p>Aide-moi à répondre à un message mécontent.</p>
+    <p>Ce qu'on me reproche : [les faits, sans nom]<br>Ce qui est exact : [...]<br>Ce qui est inexact : [...]<br>Ce que je propose : [...]</p>
+    <p>Écris une réponse calme de 120 mots maximum. Reconnais le problème, corrige l'erreur sans accuser, puis présente ma proposition. N'ajoute aucun fait ni aucune promesse. S'il te manque une information, pose-moi la question avant d'écrire.</p></div>
+  <p>La fin du prompt compte autant que le début. Elle réduit le risque que l'IA remplisse les trous à votre place. Elle ne le supprime pas, d'où la relecture.</p>
+  <h2>Un exemple, inventé pour l'occasion</h2>
+  <p>Un client écrit : "Cinq jours de retard et personne ne répond, c'est inadmissible. Je veux être remboursé en totalité."</p>
+  <p>Le retard est réel. Par contre, un message l'annonçait le jour prévu de la livraison. Le vendeur peut rembourser les frais de port, pas la commande entière.</p>
+  <div class="snippet">
+    <p>Bonjour,</p>
+    <p>Votre commande est arrivée avec cinq jours de retard et je vous présente mes excuses.</p>
+    <p>Un message vous prévenait le jour prévu de la livraison. Il a pu se perdre dans vos courriers indésirables, je vous le renvoie si vous le souhaitez.</p>
+    <p>Je ne peux pas rembourser la commande, que vous avez bien reçue. Je vous propose en revanche de rembourser les frais de port. Un simple "oui" en réponse et je m'en occupe.</p>
+    <p>Cordialement,</p></div>
+  <p>Remarquez le refus. Il est écrit clairement, une seule fois, avec une solution juste derrière. L'IA a tendance à le noyer dans la politesse : remettez-le en clair si besoin.</p>
+  <h2>Avant d'envoyer</h2>
+  <p>Relisez en cherchant une promesse que vous n'avez pas faite. C'est l'erreur la plus coûteuse, et elle passe inaperçue parce que la phrase est bien tournée.</p>
+  <p>Et si le message parle d'avocat, de mise en demeure ou de licenciement, n'envoyez rien sans l'avis de quelqu'un de compétent. Une IA ne remplace pas un conseil juridique, même quand elle en prend le ton.</p>
+
+  <div class="cta-block"><h3>D'autres situations de travail</h3>
+    <p>Le livre "48 Cas d'Usage : L'IA au Quotidien" en rassemble 48, avec un prompt à copier et ce qu'il faut vérifier soi-même.</p>
+    <a class="btn-white" href="https://www.amazon.fr/dp/B0HX2LYZMN" target="_blank" rel="noopener">Voir le livre 4 sur Amazon</a></div>
+  <div class="faq"><h2>Questions fréquentes</h2>
+    <div class="faq-item"><p class="faq-q">Puis-je coller l'email reçu dans ChatGPT ?</p><p class="faq-a">Mieux vaut éviter. Un email contient presque toujours un nom, parfois une adresse ou un numéro de client. Racontez les faits avec vos mots, ça suffit largement.</p></div>
+    <div class="faq-item"><p class="faq-q">Et si la réponse sonne faux ?</p><p class="faq-a">Changez-la à la main. Vous pouvez aussi demander à l'IA de garder le même contenu avec des phrases plus simples, puis comparer. Si vous ne diriez jamais la phrase à voix haute, elle n'a rien à faire dans votre email.</p></div>
+  </div>
+  <div class="related-articles"><h3>Sur le même sujet</h3>
+    <a class="related-link" href="/blog/bien-ecrire-prompt-chatgpt.html">Comment bien écrire un prompt ChatGPT : les techniques qui changent tout</a>
+    <a class="related-link" href="/blog/cas-usage-ia-quotidien.html">Cas d'usage de l'IA au quotidien : 12 exemples concrets et utiles</a>
+  </div>
+</article>
+<footer>
+  <p><a href="/">IA pour Tous</a> · Par Mathieu Giroux, conseiller numérique · <a href="/#guide">Guide gratuit</a></p>
+</footer>
+</body>
+</html>
