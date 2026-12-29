@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Que ne faut-il jamais écrire à une IA ?</title>
+  <meta name="description" content="Mots de passe, numéro de carte, dossier médical, secrets d'un client : ce qu'il ne faut pas donner à ChatGPT, et comment poser votre question quand même." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mathieugiroux.fr/blog/que-ne-jamais-ecrire-a-une-ia.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Que ne faut-il jamais écrire à une IA ?",
+  "description": "Mots de passe, numéro de carte, dossier médical, secrets d'un client : ce qu'il ne faut pas donner à ChatGPT, et comment poser votre question quand même.",
+  "author": {
+    "@type": "Person",
+    "name": "Mathieu Giroux"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "IA pour Tous"
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Puis-je donner mon prénom à ChatGPT ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, un prénom seul suffit rarement à vous retrouver. Le risque monte quand on l'ajoute à une ville, un employeur et une date de naissance dans la même conversation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un abonnement payant règle-t-il le problème ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, pas à lui seul. Payer pour un compte personnel ne coupe pas automatiquement l'utilisation de vos conversations pour l'entraînement. Regardez le réglage, même sur un compte payant."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je envoyer une photo de ma facture ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Masquez d'abord votre nom, votre adresse, le numéro de client et le RIB. Une photo contient tout ce qui est imprimé dessus, y compris ce que vous n'avez pas remarqué dans un coin."
+      }
+    }
+  ]
+}
+</script>
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --cream: #faf9f7;
+      --black: #111110;
+      --grey: #6b6b6b;
+      --light-grey: #e8e6e2;
+    }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { background: var(--cream); color: var(--black); font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; line-height: 1.7; }
+
+    /* NAV */
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; border-bottom: 1px solid var(--light-grey); position: sticky; top: 0; background: var(--cream); z-index: 100; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; text-decoration: none; color: var(--black); }
+    .nav-cta { background: var(--black); color: white; padding: 0.5rem 1.2rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 500; text-decoration: none; }
+    .nav-cta:hover { opacity: 0.85; }
+
+    /* ARTICLE */
+    .article-container { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+
+    .breadcrumb { font-size: 0.8rem; color: var(--grey); margin-bottom: 2rem; }
+    .breadcrumb a { color: var(--grey); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--black); }
+
+    .article-meta { font-size: 0.8rem; color: var(--grey); margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+    h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
+
+    .article-intro { font-size: 1.1rem; color: var(--grey); line-height: 1.8; margin-bottom: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid var(--light-grey); }
+
+    h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; margin: 2.5rem 0 1rem; }
+    h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 0.6rem; }
+    p { margin-bottom: 1.2rem; }
+    ul, ol { padding-left: 1.5rem; margin-bottom: 1.2rem; }
+    li { margin-bottom: 0.6rem; }
+
+    .encadre { background: white; border: 1px solid var(--light-grey); border-radius: 8px; padding: 1.5rem; margin: 2rem 0; }
+    .encadre-titre { font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.8rem; color: var(--grey); }
+
+    .snippet { background: white; border: 1px solid var(--light-grey); border-left: 3px solid var(--black); border-radius: 8px; padding: 1.5rem; margin: 1.5rem 0; font-size: 0.95rem; }
+    .snippet-titre { font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.8rem; color: var(--grey); }
+    .snippet p { margin-bottom: 0.6rem; font-style: italic; }
+
+    .faq { margin-top: 2.5rem; }
+    .faq-item { border-top: 1px solid var(--light-grey); padding: 1.2rem 0; }
+    .faq-q { font-weight: 600; margin-bottom: 0.5rem; }
+    .faq-a { color: var(--grey); font-size: 0.95rem; }
+
+    .cta-block { background: var(--black); color: white; border-radius: 12px; padding: 2.5rem; margin: 3rem 0; text-align: center; }
+    .cta-block h3 { color: white; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 0.8rem; }
+    .cta-block p { color: rgba(255,255,255,0.7); margin-bottom: 1.5rem; font-size: 0.95rem; }
+    .btn-white { background: white; color: var(--black); padding: 0.8rem 2rem; border-radius: 2rem; font-weight: 600; text-decoration: none; font-size: 0.95rem; display: inline-block; }
+    .btn-white:hover { opacity: 0.9; }
+
+    a { color: var(--black); }
+    a:hover { opacity: 0.65; }
+    .related-articles { border-top: 1px solid var(--light-grey); margin-top: 3rem; padding-top: 2rem; }
+    .related-articles h3 { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--grey); margin-bottom: 1rem; }
+    .related-link { display: block; padding: 1rem 0; border-bottom: 1px solid var(--light-grey); text-decoration: none; color: var(--black); font-weight: 500; }
+    .related-link:hover { opacity: 0.65; }
+    footer { border-top: 1px solid var(--light-grey); padding: 2rem; text-align: center; font-size: 0.8rem; color: var(--grey); }
+    footer a { color: var(--grey); }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="/">IA pour Tous .</a>
+  <a class="nav-cta" href="/#guide">Guide gratuit</a>
+</nav>
+<article class="article-container">
+  <div class="breadcrumb"><a href="/">Accueil</a> › <a href="/blog/">Blog</a> › Ce qu'il ne faut pas écrire à une IA</div>
+  <p class="article-meta">Mathieu Giroux · 29 décembre 2026 · 4 min de lecture</p>
+  <h1>Que ne faut-il jamais écrire à une IA ?</h1>
+  <p class="article-intro">Vos mots de passe, vos numéros de carte et de compte, vos papiers d'identité, votre dossier médical et tout ce qui concerne quelqu'un d'autre sans son accord. Pour le reste, une question fonctionne presque toujours aussi bien sans les noms.</p>
+  <h2>Où part ce que vous tapez</h2>
+  <p>Votre message est envoyé à l'entreprise qui fait tourner l'IA. Il est enregistré dans votre historique et, selon vos réglages, il peut servir à entraîner les prochaines versions. Une <a href="https://cnil.fr/sites/cnil/files/2025-03/tpe_pme_ficheia_4_les_precautions_0.pdf" target="_blank" rel="noopener">fiche destinée aux petites entreprises, publiée sur le site de la CNIL</a>, demande de ne rien y mettre de confidentiel, de personnel ou de stratégique.</p>
+  <p>Il y a aussi un risque beaucoup plus banal : l'ordinateur familial resté connecté, avec toutes vos conversations dans la colonne de gauche.</p>
+  <h2>La liste à garder en tête</h2>
+  <ul>
+    <li>Mots de passe et codes reçus par SMS. Aucune IA n'en a besoin pour vous répondre.</li>
+    <li>Numéro de carte bancaire, RIB, numéro fiscal, numéro de sécurité sociale.</li>
+    <li>Photo de carte d'identité, de passeport ou de bulletin de paie non masqué.</li>
+    <li>Résultats d'analyses ou ordonnances avec votre nom dessus.</li>
+    <li>Le nom d'un collègue, d'un client, d'un voisin, et ce que vous savez de leur vie.</li>
+    <li>Les documents internes de votre travail, sauf si votre employeur a autorisé l'outil.</li>
+  </ul>
+  <p>L'avant-dernière ligne est celle qu'on oublie. On fait attention à ses propres données, puis on colle le message d'une amie en entier pour savoir quoi lui répondre. Elle n'a rien demandé.</p>
+  <h2>Poser la même question sans rien donner</h2>
+  <p>Gardez la situation, retirez l'identité. L'IA raisonne sur "un locataire avec deux mois de retard" aussi bien que sur votre nom et votre adresse. Voici un prompt qui l'oblige à vous signaler ce qui dépasse.</p>
+  <div class="snippet">
+    <p>J'ai besoin d'aide sur une situation personnelle. J'ai retiré les noms et les numéros.</p>
+    <p>La situation : [les faits, avec "mon propriétaire", "une collègue", "le client"]<br>Ce que je veux obtenir : [...]</p>
+    <p>Réponds avec ces informations seulement. S'il te manque un élément, demande-le sous une forme générale. Ne me demande ni nom, ni adresse, ni numéro. Si tu vois dans mon message un détail qui permet d'identifier quelqu'un, dis-le-moi.</p></div>
+  <p>Ce dernier contrôle arrive après l'envoi, donc il vous sert pour la fois suivante. Le vrai tri se fait avant d'appuyer sur Entrée.</p>
+  <h2>Un exemple, inventé pour l'occasion</h2>
+  <p>Première version : "Je m'appelle Odile Verrier, j'habite 14 rue des Tanneurs, je dois 1 140 euros à M. Pasquet pour octobre et novembre. Écris-lui."</p>
+  <p>Version à envoyer : "Je dois deux mois de loyer à mon propriétaire. Je peux payer un tiers tout de suite et le reste en quatre fois. Écris une lettre courte qui propose cet échéancier."</p>
+  <p>La seconde donne une meilleure lettre, parce qu'elle contient enfin la proposition. Odile ajoute les noms, l'adresse et les montants ensuite, dans son traitement de texte.</p>
+  <p>Méfiez-vous quand même des détails qui désignent quelqu'un sans le nommer. "La seule pharmacienne du village" n'a pas de nom, et tout le monde sait de qui il s'agit.</p>
+  <h2>Deux réglages à faire une fois</h2>
+  <p>Dans ChatGPT, ouvrez les paramètres, puis "Gestion des données", et décochez "Améliorer le modèle pour tous". Dans Claude, le réglage s'appelle "Aider à améliorer Claude", dans l'onglet "Confidentialité". La <a href="https://www.cnil.fr/fr/ia-comment-sopposer-la-reutilisation-de-ses-donnees-personnelles-entrainement-agent-conversationnel" target="_blank" rel="noopener">CNIL donne le chemin pour les autres services</a>, dont Gemini, Copilot et Le Chat. Sa page date d'octobre 2025 et les menus changent : si vous ne trouvez pas, cherchez le mot "entraînement" dans les paramètres.</p>
+  <p>Pensez aussi au mode temporaire quand il existe. La <a href="https://www.cnil.fr/sites/default/files/2026-05/affiche_ia_generative_et_vie_privee_fr.pdf" target="_blank" rel="noopener">CNIL le conseille</a>, comme le fait de supprimer ses anciennes conversations. Ces réglages réduisent le risque. Ils n'autorisent pas à coller un RIB.</p>
+  <h2>Et si c'est déjà fait ?</h2>
+  <p>Pour un mot de passe, changez-le maintenant, partout où vous l'utilisez. Pour un numéro de carte, prévenez votre banque et surveillez les opérations. Supprimez ensuite la conversation, en sachant que l'effacement chez le fournisseur peut prendre du temps et qu'il ne reprend pas ce qui a déjà servi à un entraînement.</p>
+  <p>S'il s'agit d'informations de votre travail, dites-le à votre responsable. C'est désagréable, et bien moins que s'il l'apprend autrement.</p>
+
+  <div class="cta-block"><h3>Débuter avec l'IA sans se mettre en danger</h3>
+    <p>Le livre "IA pour Tous : Comprendre et utiliser l'intelligence artificielle sans coder" part de zéro et rappelle, au fil des usages, ce qu'il vaut mieux garder pour soi.</p>
+    <a class="btn-white" href="https://www.amazon.fr/dp/B0GXDHBMLH" target="_blank" rel="noopener">Voir le livre 1 sur Amazon</a></div>
+  <div class="faq"><h2>Questions fréquentes</h2>
+    <div class="faq-item"><p class="faq-q">Puis-je donner mon prénom à ChatGPT ?</p><p class="faq-a">Oui, un prénom seul suffit rarement à vous retrouver. Le risque monte quand on l'ajoute à une ville, un employeur et une date de naissance dans la même conversation.</p></div>
+    <div class="faq-item"><p class="faq-q">Un abonnement payant règle-t-il le problème ?</p><p class="faq-a">Non, pas à lui seul. Payer pour un compte personnel ne coupe pas automatiquement l'utilisation de vos conversations pour l'entraînement. Regardez le réglage, même sur un compte payant.</p></div>
+    <div class="faq-item"><p class="faq-q">Puis-je envoyer une photo de ma facture ?</p><p class="faq-a">Masquez d'abord votre nom, votre adresse, le numéro de client et le RIB. Une photo contient tout ce qui est imprimé dessus, y compris ce que vous n'avez pas remarqué dans un coin.</p></div>
+  </div>
+  <div class="related-articles"><h3>Sur le même sujet</h3>
+    <a class="related-link" href="/blog/resumer-pdf-avec-ia.html">Résumer un PDF avec l'IA : la méthode simple et sans risque</a>
+    <a class="related-link" href="/blog/utiliser-ia-quand-on-debute.html">Comment utiliser l'IA quand on débute : guide complet sans jargon</a>
+  </div>
+</article>
+<footer>
+  <p><a href="/">IA pour Tous</a> · Par Mathieu Giroux, conseiller numérique · <a href="/#guide">Guide gratuit</a></p>
+</footer>
+</body>
+</html>

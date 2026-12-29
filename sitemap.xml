@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://mathieugiroux.fr/blog/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -67,5 +67,9 @@
   <url>
     <loc>https://mathieugiroux.fr/livres.html</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://mathieugiroux.fr/blog/que-ne-jamais-ecrire-a-une-ia.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
